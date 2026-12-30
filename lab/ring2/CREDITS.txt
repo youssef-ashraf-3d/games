@@ -1,0 +1,8 @@
+Based on javascript-racer by Jake Gordon (https://github.com/jakesgordon/javascript-racer), MIT License. Original LICENSE file is included in this folder.
+
+What we changed:
+- Rewrote the page: Arabic RTL UI, Arabic-Indic numerals, mobile touch steering, auto-accelerate, brake button.
+- Removed the tweak panel, the music and all original sprites/background (the original sprites were placeholders borrowed from OutRun and the music was licensed only for that project).
+- All sprites and backgrounds here are newly generated original art (cars, apartment blocks, lamp posts, concrete barriers, billboards, cairo-style skyline at dusk).
+- New road scenery for a contemporary Ring Road look; green gantry signs "نزلة <اسم>" using real exit names.
+- Route is stylized. The exit order is NOT the real order of the Ring Road.

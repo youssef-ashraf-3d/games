@@ -1,0 +1,2 @@
+Based on 2048 by Gabriele Cirulli (https://github.com/gabrielecirulli/2048), MIT License. Original LICENSE included. (2048 itself is based on 1024 by Veewo Studio and Threes by Asher Vollmer.)
+What we changed: new pharaonic gold/lapis theme (style/theme.css), Arabic RTL interface, Arabic-Indic numerals (js/html_actuator.js), Arabic messages, removed bundled fonts/icons/original branding text.

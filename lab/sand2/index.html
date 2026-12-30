@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>رمال الذهب | مختبر يوسف</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:linear-gradient(#0b1233,#2a1a40 60%,#5a3410);color:#f3e2b3;font-family:Tahoma,Arial,sans-serif}
+#particles-js{position:absolute;inset:0}
+#ui{position:absolute;top:0;left:0;right:0;z-index:2;text-align:center;padding:14px 10px;pointer-events:none}
+h1{margin:0;font-size:26px;color:#ffd65a;text-shadow:0 2px 12px #000}p{margin:4px 0 0;font-size:13px;opacity:.9}
+#sw{position:absolute;bottom:56px;left:0;right:0;display:flex;gap:8px;justify-content:center;z-index:2}
+#sw button{background:#3d2a12cc;border:2px solid #e8c35a;color:#ffd65a;border-radius:24px;padding:10px 16px;font-size:15px;font-family:inherit}
+#sw button.on{background:#d9a928;color:#2b1d0e;font-weight:bold}
+#credit{position:absolute;bottom:0;left:0;right:0;z-index:2;font-size:10.5px;color:#cbb88a;padding:8px 10px;line-height:1.5;text-align:center;background:#0008}#credit a{color:#f0c040}</style><script>window.__GAME_I18N=1</script><script src="/i18n.js"></script></head><body>
+<div id="particles-js"></div>
+<div id="ui"><h1>رمال الذهب</h1><p>المس أو حرّك صباعك والذهب يهرب منك. اضغط تضيف حبيبات.</p></div>
+<div id="sw"><button data-s="ankh" class="on">عنخ</button><button data-s="pyramid">هرم</button><button data-s="eye">عين حورس</button><button data-s="circle">رمال</button></div>
+<div id="credit">تصميم وتعديلات: يوسف أشرف (إعداد فرعوني جديد وأشكال مرسومة). مبنية على مكتبة <a href="https://github.com/VincentGarreau/particles.js">particles.js</a> لـ Vincent Garreau (MIT). <a href="CREDITS.txt">التعديلات والترخيص</a></div>
+<script src="particles.min.js"></script><script>
+function svg(p){return 'data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#ffd65a">'+p+'</svg>')}
+var IMG={
+ankh:svg('<path fill-rule="evenodd" d="M50 6c-15 0-24 11-24 24 0 12 8 21 18 25v8H22v10h22v27h12V73h22V63H56v-8c10-4 18-13 18-25C74 17 65 6 50 6zm0 10c8 0 13 6 13 14s-5 15-13 15-13-7-13-15 5-14 13-14z"/>'),
+pyramid:svg('<path d="M50 8 94 88H6z"/><path d="M50 8 94 88H56z" fill="#b8860b"/>'),
+eye:svg('<path d="M4 44c18-22 54-30 80-10 4 3 8 7 12 10-4 3-8 7-12 10-8 6-14 9-22 11l4 14h-12l-4-12c-18 0-37-8-46-23z"/><circle cx="52" cy="46" r="11" fill="#1f4aa8"/><circle cx="52" cy="46" r="5" fill="#000"/>')};
+function go(s){var shape=s=='circle'?{type:'circle'}:{type:'image',image:{src:IMG[s],width:100,height:100}};
+ particlesJS('particles-js',{particles:{number:{value:window.innerWidth<600?42:80,density:{enable:true,value_area:800}},color:{value:['#ffd65a','#e0a23a','#f3e2b3']},shape:Object.assign({stroke:{width:0,color:'#000'}},shape),opacity:{value:.8,random:true},size:{value:s=='circle'?3:16,random:true},line_linked:{enable:true,distance:130,color:'#e8c35a',opacity:.3,width:1},move:{enable:true,speed:1.6,direction:'top',random:true,out_mode:'out'}},
+ interactivity:{detect_on:'window',events:{onhover:{enable:true,mode:'repulse'},onclick:{enable:true,mode:'push'},resize:true},modes:{repulse:{distance:120,duration:.4},push:{particles_nb:4}}},retina_detect:true});window.__shape=s}
+go('ankh');
+document.querySelectorAll('#sw button').forEach(function(b){function f(e){e.preventDefault();document.querySelectorAll('#sw button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var c=document.querySelector('#particles-js canvas');if(window.pJSDom&&pJSDom.length){pJSDom[0].pJS.fn.vendors.destroypJS();pJSDom=[];}go(b.dataset.s)}b.addEventListener('click',f)});
+</script></body></html>

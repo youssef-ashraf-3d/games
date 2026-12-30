@@ -1,0 +1,7 @@
+Based on javascript-tetris by Jake Gordon (https://github.com/jakesgordon/javascript-tetris), MIT License. The original LICENSE file is in this folder.
+
+What we changed:
+- Core engine (piece bitmasks, collision, line clearing, scoring) is from the original.
+- New visual identity and name: carved sandstone blocks with hieroglyph glyphs in a gold, lapis, turquoise and carnelian palette. The original texture.jpg and look are not used.
+- Added: ghost piece, hard drop, Arabic RTL interface and Arabic-Indic numerals, on-screen touch buttons, mobile layout.
+- Removed the FPS stats widget.

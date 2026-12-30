@@ -1,0 +1,2 @@
+Uses particles.js by Vincent Garreau (https://github.com/VincentGarreau/particles.js), MIT License. LICENSE.md and the unmodified particles.min.js are included.
+What we changed: new configuration (gold palette, upward drift, repulse on touch/hover, tap to add), hand-drawn SVG shapes (ankh, pyramid, eye of Horus), shape switcher, Arabic interface.
